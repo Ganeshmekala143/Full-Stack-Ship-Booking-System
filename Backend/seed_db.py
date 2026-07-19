@@ -2,7 +2,7 @@ import pymongo
 from pymongo import MongoClient
 
 # Connection configuration
-MONGODB_URI = "mongodb+srv://ganeshmekala608_db_user:Ganesh%40143" + "@" + "cluster0.vfipasx.mongodb.net/"
+MONGODB_URI = "Your url..."
 client = MongoClient(MONGODB_URI)
 db = client['ship_booking_db']
 
