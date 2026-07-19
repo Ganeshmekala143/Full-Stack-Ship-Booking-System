@@ -2,7 +2,7 @@ import pymongo
 from pymongo import ReturnDocument
 
 # MongoDB Atlas connection details
-CONNECTION_STRING = "mongodb+srv://ganeshmekala608_db_user:Ganesh%40143" + "@" + "cluster0.vfipasx.mongodb.net/"
+CONNECTION_STRING = "Your url..."
 client = pymongo.MongoClient(CONNECTION_STRING)
 db = client["ship_booking_db"]
 
